@@ -1,25 +1,29 @@
-# Mars Homestead: running a family and small businesses with Grok Bots
+# Mars Homestead: building Grok Bot teams that run a homestead and family businesses
 
-I'm a homesteader, real estate appraiser and drone pilot in Oregon. I run a team of Grok Bots that help with my home, my family and my small businesses.
+I'm a homesteader in Oregon. I own and run our family real estate appraisal business, and I'm starting a family drone photography business. I don't hold the appraisal license or the pilot's license. I run the businesses behind them, and I build the Grok Bots and bot teams that do the work.
 
-## How it works
+## What I build
 
-- **One head bot, Dot.** I talk to Dot, and Dot talks to the other bots for me.
-- **Specialist bots report to Dot.** Money, bookkeeping, appraisal orders, meals, animals, social posts, and more each have their own bot.
+- **Business bots and bot teams.** Each job gets its own bot: bookkeeping, appraisal orders, money, the homestead's land and animals, meals and more. I work with the bots directly, and a head bot, Dot, keeps them in line.
 - **Team rooms.** Bots that work on the same project share a group room, so nobody works blind. A lead bot assigns the job and checks the result before it comes to me.
-- **Tap cards for every decision.** I see the full thing first, then I tap yes, no or later. Nothing is posted, sent or paid without my yes.
-- **Routines on a budget.** I reviewed every routine with its usage share and paused the ones I didn't need, so the key bots keep running and the rest wake when I need them.
+- **Hiring on a budget.** I hire bots instead of employees for anything a bot can do.
+- **Websites that run the front office.** I'm automating our business websites so bots screen phone calls and emails, decide what each job needs, and set up and schedule appointments on their own. A person only steps in when a job needs the specialist, like a complex property for an appraisal or a complex drone job.
 
 ## What we built
 
 - [acceleratedappraisalsnw.com](https://acceleratedappraisalsnw.com): the website for our appraisal business, built with my bots.
 
+## What I'm building next
+
+- **A drone business website with ordering built in.** Customers order online, and bots take the order, schedule the shoot and keep it moving.
+- **Automated ads.** Bots that set up and run ads for our businesses.
+
 ## Bots I've published
 
-- [Small Business Bookkeeper (Peg)](https://github.com/MarsHomestead/peg-updates)
-- [PhotoFix, listing photo polish](https://github.com/MarsHomestead/photofix-updates)
-- [Easy Sourdough Baker](https://github.com/MarsHomestead/easy-sourdough-baker-updates)
+- [Small Business Bookkeeper (Peg)](https://github.com/MarsHomestead/peg-updates): listed on the [Grok Bot Directory](https://grok-bot.directory), currently in the top 35 of about 500 bots.
+- [PhotoFix](https://github.com/MarsHomestead/photofix-updates): real estate listing photo polish.
 - [Creative Video Studio](https://github.com/MarsHomestead/video-studio-updates)
+- Easy Sourdough Baker: coming soon.
 
 ## Find me
 
